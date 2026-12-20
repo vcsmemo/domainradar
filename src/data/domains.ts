@@ -15,58 +15,58 @@ export interface ExpiredDomain {
   droppedAt: string;
 }
 
-export const LAST_UPDATED_AT = "Dec 19, 2026";
+export const LAST_UPDATED_AT = "Dec 20, 2026";
 
 export const DOMAINS: ExpiredDomain[] = [
   {
     "id": 1,
-    "name": "opshub.io",
-    "maskedName": "o***ub.io",
-    "tld": ".io",
-    "niche": "DevTools",
-    "domainAgeYears": 6,
-    "drScore": 46,
-    "backlinksCount": 1285,
-    "referringDomains": 64,
+    "name": "cloudmind.ai",
+    "maskedName": "c***nd.ai",
+    "tld": ".ai",
+    "niche": "AI",
+    "domainAgeYears": 8,
+    "drScore": 45,
+    "backlinksCount": 3056,
+    "referringDomains": 92,
     "featuredBacklinks": [
-      "TechCrunch",
       "ProductHunt",
-      "X/Twitter"
+      "TechCrunch",
+      "GitHub"
     ],
     "dropStatus": "Pending Delete",
-    "checkUrl": "https://porkbun.com/checkout/search?q=opshub.io",
+    "checkUrl": "https://porkbun.com/checkout/search?q=cloudmind.ai",
     "isClean": true,
-    "droppedAt": "Dec 19, 2026"
+    "droppedAt": "Dec 20, 2026"
   },
   {
     "id": 2,
-    "name": "metriclab.app",
-    "maskedName": "m***ab.app",
-    "tld": ".app",
-    "niche": "DevTools",
-    "domainAgeYears": 7,
-    "drScore": 44,
-    "backlinksCount": 2893,
-    "referringDomains": 75,
+    "name": "devlab.ai",
+    "maskedName": "d***ab.ai",
+    "tld": ".ai",
+    "niche": "AI",
+    "domainAgeYears": 5,
+    "drScore": 45,
+    "backlinksCount": 4410,
+    "referringDomains": 56,
     "featuredBacklinks": [
-      "Bloomberg",
-      "Forbes",
-      "ProductHunt"
+      "HackerNews",
+      "Vercel",
+      "GitHub"
     ],
-    "dropStatus": "Available",
-    "checkUrl": "https://porkbun.com/checkout/search?q=metriclab.app",
+    "dropStatus": "Pending Delete",
+    "checkUrl": "https://porkbun.com/checkout/search?q=devlab.ai",
     "isClean": true,
-    "droppedAt": "Dec 19, 2026"
+    "droppedAt": "Dec 20, 2026"
   },
   {
     "id": 3,
-    "name": "hubops.io",
-    "maskedName": "h***ps.io",
-    "tld": ".io",
-    "niche": "DevTools",
-    "domainAgeYears": 6,
-    "drScore": 44,
-    "backlinksCount": 1561,
+    "name": "medpulse.com",
+    "maskedName": "m***se.com",
+    "tld": ".com",
+    "niche": "Health",
+    "domainAgeYears": 5,
+    "drScore": 43,
+    "backlinksCount": 3041,
     "referringDomains": 136,
     "featuredBacklinks": [
       "HackerNews",
@@ -74,92 +74,12 @@ export const DOMAINS: ExpiredDomain[] = [
       "GitHub"
     ],
     "dropStatus": "Pending Delete",
-    "checkUrl": "https://porkbun.com/checkout/search?q=hubops.io",
+    "checkUrl": "https://porkbun.com/checkout/search?q=medpulse.com",
     "isClean": true,
-    "droppedAt": "Dec 19, 2026"
+    "droppedAt": "Dec 20, 2026"
   },
   {
     "id": 4,
-    "name": "agentboost.app",
-    "maskedName": "a***st.app",
-    "tld": ".app",
-    "niche": "AI",
-    "domainAgeYears": 7,
-    "drScore": 44,
-    "backlinksCount": 2097,
-    "referringDomains": 148,
-    "featuredBacklinks": [
-      "Medium",
-      "Substack",
-      "Forbes"
-    ],
-    "dropStatus": "Pending Delete",
-    "checkUrl": "https://porkbun.com/checkout/search?q=agentboost.app",
-    "isClean": true,
-    "droppedAt": "Dec 19, 2026"
-  },
-  {
-    "id": 5,
-    "name": "metricops.com",
-    "maskedName": "m***ps.com",
-    "tld": ".com",
-    "niche": "DevTools",
-    "domainAgeYears": 7,
-    "drScore": 40,
-    "backlinksCount": 2620,
-    "referringDomains": 75,
-    "featuredBacklinks": [
-      "Medium",
-      "Substack",
-      "Forbes"
-    ],
-    "dropStatus": "Available",
-    "checkUrl": "https://porkbun.com/checkout/search?q=metricops.com",
-    "isClean": true,
-    "droppedAt": "Dec 19, 2026"
-  },
-  {
-    "id": 6,
-    "name": "hubscale.com",
-    "maskedName": "h***le.com",
-    "tld": ".com",
-    "niche": "SaaS",
-    "domainAgeYears": 6,
-    "drScore": 39,
-    "backlinksCount": 2744,
-    "referringDomains": 55,
-    "featuredBacklinks": [
-      "ProductHunt",
-      "TechCrunch",
-      "GitHub"
-    ],
-    "dropStatus": "Pending Delete",
-    "checkUrl": "https://porkbun.com/checkout/search?q=hubscale.com",
-    "isClean": true,
-    "droppedAt": "Dec 19, 2026"
-  },
-  {
-    "id": 7,
-    "name": "stackbench.co",
-    "maskedName": "s***ch.co",
-    "tld": ".co",
-    "niche": "DevTools",
-    "domainAgeYears": 3,
-    "drScore": 39,
-    "backlinksCount": 2680,
-    "referringDomains": 150,
-    "featuredBacklinks": [
-      "TechCrunch",
-      "ProductHunt",
-      "X/Twitter"
-    ],
-    "dropStatus": "Available",
-    "checkUrl": "https://porkbun.com/checkout/search?q=stackbench.co",
-    "isClean": true,
-    "droppedAt": "Dec 19, 2026"
-  },
-  {
-    "id": 8,
     "name": "promptgenie.app",
     "maskedName": "p***ie.app",
     "tld": ".app",
@@ -169,17 +89,17 @@ export const DOMAINS: ExpiredDomain[] = [
     "backlinksCount": 1250,
     "referringDomains": 55,
     "featuredBacklinks": [
-      "Bloomberg",
-      "Forbes",
-      "ProductHunt"
+      "HackerNews",
+      "Vercel",
+      "GitHub"
     ],
     "dropStatus": "Pending Delete",
     "checkUrl": "https://porkbun.com/checkout/search?q=promptgenie.app",
     "isClean": true,
-    "droppedAt": "Dec 19, 2026"
+    "droppedAt": "Dec 20, 2026"
   },
   {
-    "id": 9,
+    "id": 5,
     "name": "saasmetric.co",
     "maskedName": "s***ic.co",
     "tld": ".co",
@@ -189,73 +109,153 @@ export const DOMAINS: ExpiredDomain[] = [
     "backlinksCount": 1850,
     "referringDomains": 72,
     "featuredBacklinks": [
-      "HackerNews",
-      "Vercel",
+      "ProductHunt",
+      "TechCrunch",
       "GitHub"
     ],
     "dropStatus": "Available",
     "checkUrl": "https://porkbun.com/checkout/search?q=saasmetric.co",
     "isClean": true,
-    "droppedAt": "Dec 19, 2026"
+    "droppedAt": "Dec 20, 2026"
   },
   {
-    "id": 10,
-    "name": "vectorgenie.dev",
-    "maskedName": "v***ie.dev",
-    "tld": ".dev",
+    "id": 6,
+    "name": "github.ai",
+    "maskedName": "g***ub.ai",
+    "tld": ".ai",
     "niche": "AI",
     "domainAgeYears": 5,
-    "drScore": 34,
-    "backlinksCount": 1045,
-    "referringDomains": 95,
+    "drScore": 33,
+    "backlinksCount": 4043,
+    "referringDomains": 94,
+    "featuredBacklinks": [
+      "Medium",
+      "Substack",
+      "Forbes"
+    ],
+    "dropStatus": "Pending Delete",
+    "checkUrl": "https://porkbun.com/checkout/search?q=github.ai",
+    "isClean": true,
+    "droppedAt": "Dec 20, 2026"
+  },
+  {
+    "id": 7,
+    "name": "neurapulse.dev",
+    "maskedName": "n***se.dev",
+    "tld": ".dev",
+    "niche": "AI",
+    "domainAgeYears": 6,
+    "drScore": 32,
+    "backlinksCount": 2958,
+    "referringDomains": 80,
+    "featuredBacklinks": [
+      "ProductHunt",
+      "TechCrunch",
+      "GitHub"
+    ],
+    "dropStatus": "Pending Delete",
+    "checkUrl": "https://porkbun.com/checkout/search?q=neurapulse.dev",
+    "isClean": true,
+    "droppedAt": "Dec 20, 2026"
+  },
+  {
+    "id": 8,
+    "name": "hubboard.app",
+    "maskedName": "h***rd.app",
+    "tld": ".app",
+    "niche": "SaaS",
+    "domainAgeYears": 7,
+    "drScore": 31,
+    "backlinksCount": 1987,
+    "referringDomains": 84,
+    "featuredBacklinks": [
+      "HackerNews",
+      "Vercel",
+      "GitHub"
+    ],
+    "dropStatus": "Pending Delete",
+    "checkUrl": "https://porkbun.com/checkout/search?q=hubboard.app",
+    "isClean": true,
+    "droppedAt": "Dec 20, 2026"
+  },
+  {
+    "id": 9,
+    "name": "pulseboard.com",
+    "maskedName": "p***rd.com",
+    "tld": ".com",
+    "niche": "SaaS",
+    "domainAgeYears": 4,
+    "drScore": 31,
+    "backlinksCount": 3762,
+    "referringDomains": 105,
     "featuredBacklinks": [
       "TechCrunch",
       "ProductHunt",
       "X/Twitter"
     ],
     "dropStatus": "Pending Delete",
-    "checkUrl": "https://porkbun.com/checkout/search?q=vectorgenie.dev",
+    "checkUrl": "https://porkbun.com/checkout/search?q=pulseboard.com",
     "isClean": true,
-    "droppedAt": "Dec 19, 2026"
+    "droppedAt": "Dec 20, 2026"
   },
   {
-    "id": 11,
-    "name": "agentboard.co",
-    "maskedName": "a***rd.co",
-    "tld": ".co",
-    "niche": "AI",
-    "domainAgeYears": 8,
-    "drScore": 29,
-    "backlinksCount": 3396,
-    "referringDomains": 38,
-    "featuredBacklinks": [
-      "ProductHunt",
-      "TechCrunch",
-      "GitHub"
-    ],
-    "dropStatus": "Pending Delete",
-    "checkUrl": "https://porkbun.com/checkout/search?q=agentboard.co",
-    "isClean": true,
-    "droppedAt": "Dec 19, 2026"
-  },
-  {
-    "id": 12,
-    "name": "hyperbase.ai",
-    "maskedName": "h***se.ai",
+    "id": 10,
+    "name": "metametrics.ai",
+    "maskedName": "m***cs.ai",
     "tld": ".ai",
     "niche": "AI",
     "domainAgeYears": 3,
-    "drScore": 28,
-    "backlinksCount": 4290,
-    "referringDomains": 141,
+    "drScore": 29,
+    "backlinksCount": 1830,
+    "referringDomains": 98,
     "featuredBacklinks": [
       "ProductHunt",
       "TechCrunch",
       "GitHub"
     ],
-    "dropStatus": "Pending Delete",
-    "checkUrl": "https://porkbun.com/checkout/search?q=hyperbase.ai",
+    "dropStatus": "Available",
+    "checkUrl": "https://porkbun.com/checkout/search?q=metametrics.ai",
     "isClean": true,
-    "droppedAt": "Dec 19, 2026"
+    "droppedAt": "Dec 20, 2026"
+  },
+  {
+    "id": 11,
+    "name": "logicmetrics.io",
+    "maskedName": "l***cs.io",
+    "tld": ".io",
+    "niche": "AI",
+    "domainAgeYears": 5,
+    "drScore": 29,
+    "backlinksCount": 4463,
+    "referringDomains": 82,
+    "featuredBacklinks": [
+      "Bloomberg",
+      "Forbes",
+      "ProductHunt"
+    ],
+    "dropStatus": "Pending Delete",
+    "checkUrl": "https://porkbun.com/checkout/search?q=logicmetrics.io",
+    "isClean": true,
+    "droppedAt": "Dec 20, 2026"
+  },
+  {
+    "id": 12,
+    "name": "metriclab.app",
+    "maskedName": "m***ab.app",
+    "tld": ".app",
+    "niche": "DevTools",
+    "domainAgeYears": 7,
+    "drScore": 28,
+    "backlinksCount": 3269,
+    "referringDomains": 55,
+    "featuredBacklinks": [
+      "HackerNews",
+      "Vercel",
+      "GitHub"
+    ],
+    "dropStatus": "Available",
+    "checkUrl": "https://porkbun.com/checkout/search?q=metriclab.app",
+    "isClean": true,
+    "droppedAt": "Dec 20, 2026"
   }
 ];
